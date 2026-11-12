@@ -1,0 +1,38 @@
+{
+  "title": "bsdf-tools",
+  "description": "Measured BRDF data formatted for stray light software (FRED, Zemax OpticStudio, and Ansys Speos), with the MATLAB and Python tools that produce them. Hosted by the Large Optics Fabrication and Testing (LOFT) group, Wyant College of Optical Sciences, University of Arizona.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Krell, Jacob P.",
+      "affiliation": "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona",
+      "orcid": "0009-0001-1090-1211"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona",
+      "type": "ResearchGroup"
+    },
+    {
+      "name": "Kim, Daewook",
+      "affiliation": "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona",
+      "type": "Supervisor"
+    },
+    {
+      "name": "Choi, Heejoo",
+      "affiliation": "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona",
+      "type": "Supervisor"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["BRDF", "BSDF", "scatter", "stray light", "reflectance", "black coatings"],
+  "related_identifiers": [
+    {
+      "identifier": "10.1117/12.3114288",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-conferencepaper",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -416,3 +416,11 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+
+# ---- bsdf-tools ----
+# MATLAB autosaves
+*.asv
+
+# Working notes not yet vetted for public release (kept locally; back up elsewhere)
+RTW/

@@ -1,12 +1,61 @@
 cff-version: 1.2.0
-message: "If you use this software or its associated datasets, please cite it as below."
+message: "If you use these data or tools, please cite the paper below (preferred citation) and the version of this repository you used."
+type: software
 title: "bsdf-tools"
+abstract: "Measured BRDF data formatted for stray light software (FRED, Zemax OpticStudio, and Ansys Speos), with the MATLAB and Python tools that produce them."
 authors:
   - family-names: Krell
     given-names: Jacob P.
     affiliation: "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona"
-version: 1.x.x
+    orcid: "https://orcid.org/0009-0001-1090-1211"
+version: "1.5.2"
 date-released: 2026-xx-xx
 url: "https://github.com/ua-loft/bsdf-tools"
-repository-code: "https://github.com/ua-loft/bsdf-tools/tree/v1.x.x"
+repository-code: "https://github.com/ua-loft/bsdf-tools/tree/v1.5.2"
 license: MIT
+keywords:
+  - BRDF
+  - BSDF
+  - scatter
+  - stray light
+  - reflectance
+  - black coatings
+preferred-citation:
+  type: conference-paper
+  title: "BRDF measurements in support of stray light design for space telescope programs at UA"
+  authors:
+    - family-names: Krell
+      given-names: Jacob P.
+      orcid: "https://orcid.org/0009-0001-1090-1211"
+    - family-names: Anderson
+      given-names: Nikolaus
+    - family-names: Mavko
+      given-names: Matthew E.
+    - family-names: Ard
+      given-names: Cameron C.
+    - family-names: Scoggins
+      given-names: Casey
+    - family-names: Nicolas
+      given-names: Pierre
+    - family-names: Kautz
+      given-names: Maggie Y.
+    - family-names: Choi
+      given-names: Heejoo
+    - family-names: Kim
+      given-names: Daewook
+    - family-names: Douglas
+      given-names: Ewan S.
+  editors:
+    - family-names: Choi
+      given-names: Heejoo
+    - family-names: Ottevaere
+      given-names: Heidi
+  collection-title: "Optical Manufacturing and Testing 2026"
+  collection-type: proceedings
+  volume: 14215
+  start: "142150U"
+  publisher:
+    name: SPIE
+  year: 2026
+  doi: "10.1117/12.3114288"
+  url: "https://doi.org/10.1117/12.3114288"
