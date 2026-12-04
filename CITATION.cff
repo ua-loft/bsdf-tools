@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these data or tools, please cite the paper below (preferred citation) and the version of this repository you used."
-type: software
-title: "bsdf-tools"
+type: dataset
+title: "bsdf-tools: Measured BRDF data for stray light analysis from the Wyant College of Optical Sciences, University of Arizona"
 abstract: "Measured BRDF data formatted for stray light software (FRED, Zemax OpticStudio, and Ansys Speos), with the MATLAB and Python tools that produce them."
 authors:
   - family-names: Krell

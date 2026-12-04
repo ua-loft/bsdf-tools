@@ -1,6 +1,6 @@
 {
-  "title": "bsdf-tools",
-  "description": "Measured BRDF data formatted for stray light software (FRED, Zemax OpticStudio, and Ansys Speos), with the MATLAB and Python tools that produce them. Hosted by the Large Optics Fabrication and Testing (LOFT) group, Wyant College of Optical Sciences, University of Arizona.",
+  "title": "bsdf-tools: Measured BRDF data for stray light analysis from the Wyant College of Optical Sciences, University of Arizona",
+  "description": "Measured BRDF data formatted for stray light software (FRED, Zemax OpticStudio, and Ansys Speos), with the MATLAB and Python tools that produce them. A collaboration between the Large Optics Fabrication and Testing (LOFT) group and the Remote Sensing Group (RSG), Wyant College of Optical Sciences, University of Arizona. Measurements support space telescope programs at the University of Arizona's Steward Observatory and Wyant College.",
   "upload_type": "dataset",
   "creators": [
     {
@@ -15,18 +15,39 @@
       "type": "ResearchGroup"
     },
     {
+      "name": "Remote Sensing Group (RSG), Wyant College of Optical Sciences, University of Arizona",
+      "type": "ResearchGroup"
+    },
+    {
       "name": "Kim, Daewook",
       "affiliation": "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona",
-      "type": "Supervisor"
+      "type": "ProjectLeader"
     },
     {
       "name": "Choi, Heejoo",
       "affiliation": "Large Optics Fabrication and Testing (LOFT), Wyant College of Optical Sciences, University of Arizona",
       "type": "Supervisor"
+    },
+    {
+      "name": "Anderson, Nikolaus",
+      "affiliation": "Remote Sensing Group (RSG), Wyant College of Optical Sciences, University of Arizona",
+      "type": "DataCollector"
+    },
+    {
+      "name": "Mavko, Matthew E.",
+      "affiliation": "Remote Sensing Group (RSG), Wyant College of Optical Sciences, University of Arizona",
+      "type": "DataCollector"
     }
   ],
   "license": "MIT",
-  "keywords": ["BRDF", "BSDF", "scatter", "stray light", "reflectance", "black coatings"],
+  "keywords": [
+    "BRDF",
+    "BSDF",
+    "scatter",
+    "stray light",
+    "reflectance",
+    "black coatings"
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1117/12.3114288",

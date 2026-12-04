@@ -7,9 +7,9 @@ Planned work for bsdf-tools, in rough priority order. Nothing here is scheduled.
 
 ## 1. Release v1.5.2
 
-- [ ] Set `date-released` in [`CITATION.cff`](CITATION.cff). The `2026-xx-xx` placeholder fails CFF validation.
-- [ ] Update `repo_version` in [`fred_to_zemax.m`](processing/converters/fred_to_zemax.m). It is hardcoded to `v1.5.1` and is written into every Zemax header.
-- [ ] Update [`VERSION`](VERSION), which still says `v1.1.0`.
+- [ ] Set `date-released` in [`CITATION.cff`](../../../CITATION.cff). The `2026-xx-xx` placeholder fails CFF validation.
+- [ ] Update `repo_version` in [`fred_to_zemax.m`](../../../processing/converters/fred_to_zemax.m). It is hardcoded to `v1.5.1` and is written into every Zemax header.
+- [ ] Update [`VERSION`](../../../VERSION), which still says `v1.1.0`.
 - [ ] Replace `README.md` with `README_dev.md`, and drop the `OLD:` section.
 - [ ] Archive on Zenodo, through the GitHub integration (needs `ua-loft` org approval) or a manual upload. Manual uploads ignore `.zenodo.json`, so the metadata goes into Zenodo's form instead.
 - [ ] Add the Zenodo DOI to the README (badge and BibTeX) and to `CITATION.cff` (`doi` field). Use the concept DOI, which always resolves to the latest version.
@@ -22,8 +22,8 @@ Planned work for bsdf-tools, in rough priority order. Nothing here is scheduled.
   - **Private:** back it up off-repo (UA OneDrive or a private repo).
 
   Note that the 6 RTW files committed before 2026-11-12 remain in the public `dev` history.
-- [ ] Check other tracked files for public suitability, e.g., [`debugging_emails_20260701.pdf`](data/processed/fred/blacklab/aeroglaze/debugging_emails_20260701.pdf) and the meeting notes under [`docs/instruments/blacklab`](docs/instruments/blacklab).
-- [ ] Decide whether the `test_blacklab_dev_*` files in [`data/processed/fred/blacklab`](data/processed/fred/blacklab) are public-facing results or development files.
+- [ ] Check other tracked files for public suitability, e.g., [`debugging_emails_20260701.pdf`](../../../data/processed/fred/blacklab/aeroglaze/debugging_emails_20260701.pdf) and the meeting notes under [`docs/instruments/blacklab`](../../../docs/instruments/blacklab).
+- [ ] Decide whether the `test_blacklab_dev_*` files in [`data/processed/fred/blacklab`](../../../data/processed/fred/blacklab) are public-facing results or development files.
 - [ ] **Tiodize (OSIRIS-REx heritage):** confirm the source of any inherited data and get permission before release. Separately, confirm the finish callout of the B5 titanium-anodize control (Grade 2, 12"×12"), i.e., whether it is Tiodize Type II, another vendor's equivalent, or a different process. Keep the two data sets as separate entries even if the specs match.
 - [ ] Confirm in FRED that the `_fullAz` and non-`_fullAz` files behave the same, then update the README wording from "expected to" to "do."
 
@@ -43,7 +43,7 @@ Planned work for bsdf-tools, in rough priority order. Nothing here is scheduled.
 ## 4. Capability
 
 - [ ] Finish and validate the anisotropic routine. Earlier notes flagged quadrants with missing BRDF values.
-- [ ] Direct FRED → Speos conversion. A prototype is archived in [`processing/converters/_dev`](processing/converters/_dev).
+- [ ] Direct FRED → Speos conversion. A prototype is archived in [`processing/converters/_dev`](../../../processing/converters/_dev).
 - [ ] Multi-wavelength and SWIR Blacklab processing, beyond the current VNIR sets.
 - [ ] Generate a per-sample summary table (date, instrument, wavelength, spot size, angles, TIS) from the Zemax headers for the README.
 - [ ] Add a `CONTRIBUTING.md` for adding new instruments (expanding the README section).

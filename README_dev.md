@@ -71,7 +71,7 @@ To add a new instrument:
 4. Write the result to `data/processed/fred`, then use the converters above.
 5. Open a pull request against the `dev` branch.
 
-Coordinate conventions and format notes are in [`docs/formats`](docs/formats), and instrument documentation is in [`docs/instruments`](docs/instruments). Planned work is in [`ROADMAP.md`](ROADMAP.md).
+Coordinate conventions and format notes are in [`docs/formats`](docs/formats), and instrument documentation is in [`docs/instruments`](docs/instruments). Planned work is in [`docs/development/plans`](docs/development/plans).
 
 
 ## Repo layout
@@ -117,13 +117,14 @@ Jacob P. Krell, Nikolaus Anderson, Matthew E. Mavko, et al. "BRDF measurements i
 }
 
 
-@software{Krell_bsdf_tools,
+@dataset{Krell_bsdf_tools,
   author    = {Jacob P. Krell},
-  title     = {bsdf-tools},
-  version   = {1.5.2},
+  title     = {{bsdf-tools: Measured BRDF data for stray light analysis from the Wyant College of Optical Sciences, University of Arizona}},
+  version   = {v1.5.2},
   year      = {2026},
-  publisher = {Large Optics Fabrication and Testing (LOFT), University of Arizona},
-  url       = {https://github.com/ua-loft/bsdf-tools}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.XXXXXXX},
+  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
 }
 ```
 
@@ -140,7 +141,15 @@ The paper's BibTeX file is also in [`docs/references`](docs/references/SPIE_OP_2
 
 ## Acknowledgments
 
-LOFT group, PI: Daewook Kim. Maintainer: Jacob P. Krell.
+A collaboration between the Large Optics Fabrication and Testing (LOFT) group and the Remote Sensing Group (RSG), both at the Wyant College of Optical Sciences, University of Arizona.
+
+- **Jacob P. Krell** (LOFT): maintainer; measurements, processing, and tools
+- **Nikolaus Anderson** (RSG): Blacklab measurements, Blacklab training, and RSG lead for this collaboration
+- **Matthew E. Mavko** (RSG): Blacklab measurement support
+- **Heejoo Choi** (LOFT): technical oversight
+- **Daewook Kim** (LOFT): principal investigator
+
+The dataset's authors are its past and current lead maintainers. Measurement and other contributions are credited on the Zenodo record and in the accompanying paper.
 
 
 ## License
